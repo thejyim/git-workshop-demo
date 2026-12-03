@@ -1,6 +1,6 @@
-# include <iostream>
+#include <iostream>
 
 int main() {
-    std::cout << "Hello, World!" << std::endl;
+    std::cout << "00000000" << std::endl;
     return 0;
 }
